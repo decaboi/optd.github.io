@@ -1,0 +1,7 @@
+### `assets/img/hero-bg.jpg`
+- Descarga una imagen libre de derechos con tema “smart city + Caribbean” desde
+[Unsplash](https://unsplash.com) o [Pexels](https://pexels.com).
+- Palabras clave: `digital nomad Caribbean`, `Margarita Island tech`, `smart city beach`.
+- Guarda como `hero-bg.jpg`.
+### `assets/docs/propuesta.pdf`
+- Renombra tu documento `280925-2.doc` a PDF: **`propuesta.pdf`**.

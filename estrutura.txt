@@ -1,0 +1,18 @@
+├── index.html
+← Página principal (one-page)
+├── css/
+│ └── styles.css
+← Estilos personalizados (sin Bootstrap modificado en línea)
+├── js/
+│ └── main.js
+← Lógica ligera (formulario, smooth scroll, etc.)
+├── assets/
+│ ├── img/
+│ │ └── hero-bg.jpg
+← Imagen de fondo (reemplazable)
+│ └── docs/
+│
+└── propuesta.pdf
+← Tu documento adjunto (renombrado)
+└── README.md
+← Instrucciones de uso (opcional, pero recomendado)
